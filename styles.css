@@ -15,3 +15,25 @@ section[id]{scroll-margin-top:92px}
 @media(max-width:950px){.nav-links{gap:13px}.nav-links a{font-size:12px}}
 @media(max-width:760px){.hero-grid{min-height:auto}.section,.layout{gap:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+
+/* Experience: give the career timeline the full content width */
+.experience-section{display:block;padding:clamp(64px,7vw,92px) 0}
+.experience-wrap{display:block}
+.experience-wrap>.label{margin-bottom:22px}
+.experience-content{width:100%;max-width:none}
+.experience-heading{max-width:760px;margin-bottom:28px}
+.experience-list{width:100%;margin-top:0;gap:18px}
+.experience-card{width:100%;grid-template-columns:minmax(180px,230px) minmax(0,1fr);gap:clamp(22px,4vw,48px);padding:clamp(24px,3vw,36px)}
+.experience-period{padding-top:7px}
+.experience-detail ul{font-size:13px;line-height:1.85}
+.experience-title h3{font-size:20px}
+@media(max-width:650px){
+ .experience-section{padding:64px 0}
+ .experience-wrap>.label{margin-bottom:16px}
+ .experience-card{grid-template-columns:1fr;gap:14px;padding:22px}
+ .experience-period{display:grid;grid-template-columns:12px auto;align-items:center;gap:8px}
+ .experience-period .period-dot{grid-row:1;grid-column:1;margin:0}
+ .experience-period small{grid-column:2}
+ .experience-title{flex-wrap:wrap}
+}
