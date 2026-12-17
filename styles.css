@@ -207,3 +207,70 @@ footer{background:#1e3028}
  .cert-card strong{font-size:14px}
  .cert-card small{font-size:12px}
 }
+
+
+/* Google Sans typography and a more lively personal portrait */
+body,
+button,
+input,
+textarea,
+.nav-links a,
+.brand,
+.hero h1,
+.section-main h2,
+.experience-title h3,
+.expertise-card h3,
+.project-card h3,
+.cert-card strong,
+.education-card h3,
+.contact-grid h2 {
+  font-family: "Google Sans Flex", "Google Sans", Arial, sans-serif;
+}
+body { font-weight: 450; }
+.nav-links a { font-weight: 650; color: #465b4d; }
+.brand { font-weight: 750; color: #263a31; }
+.hero h1 { font-weight: 700; color: #263a31; }
+.hero h1 em,
+.section-main h2 em,
+.contact-grid h2 em { color: #a65332; }
+.eyebrow { font-weight: 750; color: #8c563b; }
+.section-kicker { font-weight: 750; }
+.section-main h2,
+.credentials-layout h2 { font-weight: 700; color: #263a31; }
+.experience-title h3,
+.expertise-card h3,
+.project-card h3 { font-weight: 700; color: #304b3b; }
+.cert-card strong { font-weight: 700; color: #304b3b; }
+.contact-grid h2 { font-weight: 700; }
+
+/* Replace the formal arch with a brighter, contemporary portrait treatment */
+.portrait-frame {
+  width: min(360px, 86%);
+  aspect-ratio: 4 / 5;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #dce9dc;
+  border: 1px solid #d1dfd2;
+  box-shadow: 14px 14px 0 #dce9dc, 0 22px 48px rgba(38, 58, 49, .12);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.portrait-frame img {
+  object-position: center 28%;
+  filter: saturate(1.12) contrast(1.035) brightness(1.025);
+}
+.portrait-frame:hover {
+  transform: translateY(-5px) rotate(-.5deg);
+  box-shadow: 18px 19px 0 #dce9dc, 0 28px 55px rgba(38, 58, 49, .16);
+}
+.portrait-note {
+  font-family: "Google Sans Flex", Arial, sans-serif;
+  font-style: normal;
+  font-weight: 550;
+  color: #53685a;
+}
+@media(max-width:700px) {
+  .portrait-frame { width: min(290px, 82%); border-radius: 16px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .portrait-frame { transition: none; }
+}
