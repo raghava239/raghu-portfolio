@@ -75,3 +75,18 @@ footer{font-size:11px}
  .cards p,.desc,.two-col p{font-size:14px}
  .blog-cards h3{font-size:17px}
 }
+
+
+/* Small second-step readability increase */
+body{font-size:17px;line-height:1.82}
+.lead{font-size:19px}
+.two-col p,.desc,.cards p,.experience-detail ul,.role ul{font-size:15px}
+.cards h3{font-size:18px}
+.blog-cards h3{font-size:19px}
+.nav-links a{font-size:14px}
+@media(max-width:950px){.nav-links a{font-size:13px}}
+@media(max-width:650px){
+ body{font-size:16px}
+ .lead{font-size:18px}
+ .two-col p,.desc,.cards p{font-size:14px}
+}
