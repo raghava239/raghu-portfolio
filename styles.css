@@ -153,3 +153,57 @@ body{background:var(--paper);color:var(--ink);font-family:'DM Sans',sans-serif}
 footer{background:#20231e}
 @media(max-width:950px){.hero-grid{grid-template-columns:1fr 0.75fr;gap:25px}.section,.experience-section .wrap,.projects-section .wrap,.credentials-section>.wrap{grid-template-columns:95px minmax(0,1fr);gap:25px}.experience-card{grid-template-columns:135px 1fr}.credentials-layout{grid-template-columns:1fr}}
 @media(max-width:700px){.hero-grid{grid-template-columns:1fr;min-height:0;padding-top:58px;padding-bottom:45px}.hero h1{font-size:clamp(48px,12vw,68px);letter-spacing:-3px}.hero-visual{min-height:0;margin-top:30px}.portrait-frame{width: min(270px,76%)}.portrait-note{font-size:13px}.section,.experience-section .wrap,.projects-section .wrap,.credentials-section>.wrap{display:block;padding-top:65px;padding-bottom:65px}.experience-section,.projects-section{padding:65px 0}.section-kicker{margin-bottom:18px}.experience-card{grid-template-columns:1fr;gap:12px}.expertise-grid,.project-grid{grid-template-columns:1fr}.credentials-section .section-kicker{margin-bottom:18px}.credentials-layout{display:block}.education-card{margin-top:30px}.signal-grid{gap:16px 0}.signal-grid>div{padding:0 10px}.signal-grid>div:nth-child(odd){padding-left:0}.contact-section{padding:65px 0}}
+
+
+/* Readability, warmer colors and certification grid refinement */
+:root{--paper:#f8f7f2;--soft:#eeefe8;--ink:#26352e;--muted:#59675f;--line:#d9dfd7;--orange:#a85f3d;--orange2:#a85f3d}
+body{font-size:17px;line-height:1.85;color:#26352e;background:#f8f7f2}
+.nav-links a{font-size:14px}
+.hero h1{font-size:clamp(54px,6.8vw,88px);line-height:1.06;letter-spacing:-4px}
+.lead{font-size:19px;line-height:1.9;color:#58665d}
+.hero-proof span{font-size:13px}
+.portrait-frame{box-shadow:18px 18px 0 #e3e8df}
+.portrait-note{font-size:15px;color:#626e64}
+.section-main h2,.credentials-layout h2{font-size:clamp(39px,4.6vw,56px);line-height:1.18}
+.about-statement{font-size:29px}
+.body-copy p,.experience-detail ul,.section-intro{font-size:16px;line-height:1.9}
+.experience-title h3{font-size:22px}
+.company{font-size:15px}
+.tag-row span{font-size:11px}
+.expertise-card h3{font-size:18px}
+.expertise-card p,.project-card p{font-size:14px;line-height:1.85}
+.project-card h3{font-size:19px}
+.project-type,.project-stage{font-size:9px}
+.credentials-section{background:#eeefe8}
+.credentials-layout{grid-template-columns:minmax(0,1.35fr) minmax(230px,.65fr);gap:42px}
+.cert-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.cert-card{border:0;border-top:1px solid #d1d9d0;border-radius:0;background:transparent;min-height:84px;padding:14px 5px;gap:13px}
+.cert-card:nth-last-child(-n+2){border-bottom:1px solid #d1d9d0}
+.cert-card strong{font-size:14px;line-height:1.5;color:#29382f}
+.cert-card small{font-size:12px;color:#68766d}
+.cert-icon{width:36px;height:36px;flex:0 0 36px}
+.cert-card .cert-icon.google-cert-badge{width:28px!important;height:28px!important;min-width:28px;max-width:28px;flex:0 0 28px!important;margin:0!important}
+.cert-card .cert-icon.google-cert-badge img{width:28px!important;height:28px!important;max-width:28px!important;max-height:28px!important}
+.education-card{background:#e2e8df;padding:28px}
+.education-card h3{font-size:20px}
+.education-card p:not(.eyebrow){font-size:15px}
+.contact-section{background:#263a31}
+.contact-grid h2{font-size:clamp(40px,4.8vw,58px)}
+.contact-grid>div>p:not(.eyebrow){font-size:17px}
+.contact-links a,.contact-links span{font-size:15px}
+.light{background:#f5f3eb;color:#263a31}
+.light:hover{background:#e4e9df}
+footer{background:#1e3028}
+@media(max-width:950px){.credentials-layout{grid-template-columns:1fr;gap:30px}.cert-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){
+ body{font-size:16px}
+ .hero h1{font-size:clamp(49px,12vw,68px);letter-spacing:-3px}
+ .lead{font-size:17px}
+ .section-main h2,.credentials-layout h2{font-size:clamp(36px,9vw,46px)}
+ .about-statement{font-size:25px}
+ .cert-grid{grid-template-columns:1fr}
+ .cert-card:nth-last-child(-n+2){border-bottom:0}
+ .cert-card:last-child{border-bottom:1px solid #d1d9d0}
+ .cert-card strong{font-size:14px}
+ .cert-card small{font-size:12px}
+}
