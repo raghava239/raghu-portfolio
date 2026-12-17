@@ -90,3 +90,39 @@ body{font-size:17px;line-height:1.82}
  .lead{font-size:18px}
  .two-col p,.desc,.cards p{font-size:14px}
 }
+
+
+/* Improved default reading size across the portfolio */
+body{font-size:18px;line-height:1.85}
+p{font-size:16px}
+.nav-links a{font-size:15px}
+.lead{font-size:20px;line-height:1.85}
+.meta{font-size:13px}
+.trust b{font-size:14px}
+.eyebrow,.label{font-size:12px}
+.two-col p,.desc{font-size:16px;line-height:1.9}
+.two-col .large{font-size:27px}
+.experience-detail ul,.role ul{font-size:15px;line-height:1.9}
+.experience-title h3{font-size:22px}
+.experience-title .company,.company{font-size:14px}
+.experience-period{font-size:12px}
+.experience-period small{font-size:11px}
+.cards h3{font-size:19px}
+.cards p{font-size:15px;line-height:1.9}
+.cards small{font-size:11px}
+.blog-cards h3{font-size:20px}
+.projects article a,.blog-cards b,.all{font-size:13px}
+.contact-inner p:not(.eyebrow){font-size:16px}
+.contact-links a{font-size:15px}
+.contact-links span{font-size:14px}
+footer{font-size:12px}
+.ai-agent-highlight{border-color:#e9b28f!important;background:linear-gradient(145deg,#fff 0%,#fff8f2 100%)!important}
+.ai-agent-highlight h3{color:#a94f20}
+@media(max-width:950px){.nav-links a{font-size:14px}}
+@media(max-width:650px){
+ body{font-size:16px}
+ p,.two-col p,.desc,.cards p{font-size:15px}
+ .lead{font-size:18px}
+ .two-col .large{font-size:24px}
+ .nav-links a{font-size:14px}
+}

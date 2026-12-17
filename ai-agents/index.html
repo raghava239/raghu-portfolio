@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI agent experiments and project notes by Raghu Pothula.">
+<title>AI Agents | Raghu Pothula</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<style>
+.ai-hero{background:var(--soft);padding:76px 0 58px;border-bottom:1px solid var(--line)}
+.ai-hero h1{font:800 clamp(40px,6vw,62px)/1.12 Manrope;letter-spacing:-3px;margin:16px 0}
+.ai-hero h1 em{font:400 1.05em Georgia;color:var(--orange)}
+.ai-hero p:not(.eyebrow){font-size:18px;color:var(--muted);max-width:760px}
+.ai-content{padding:65px 0 90px}
+.ai-project{background:white;border:1px solid var(--line);padding:30px;margin:24px 0;border-radius:5px}
+.ai-project h2{font:700 25px Manrope;margin:10px 0}
+.ai-project p,.ai-project li{font-size:16px;color:var(--muted);line-height:1.9}
+.status{display:inline-block;padding:5px 10px;background:#fff2e8;color:#a94f20;font-size:11px;font-weight:700;letter-spacing:1px}
+.ai-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.ai-tags span{padding:6px 10px;background:#faf5f0;color:#92502d;font-size:12px}
+@media(max-width:650px){.ai-hero p:not(.eyebrow){font-size:16px}.ai-project{padding:22px}.ai-project h2{font-size:21px}.ai-project p,.ai-project li{font-size:15px}}
+</style>
+</head>
+<body>
+<header class="site-header"><nav class="nav wrap"><a class="brand" href="../">RP<span>.</span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><div class="nav-links"><a href="../#about">About</a><a href="../#experience">Experience</a><a href="../#skills">Expertise</a><a href="../#work">Focus areas</a><a href="./">AI Agents</a><a href="../blog/">Blogs</a><a class="nav-contact" href="../#contact">Let’s talk ↗</a></div></nav></header>
+<main>
+<section class="ai-hero"><div class="wrap"><p class="eyebrow orange">EXPERIMENTS · AUTOMATION · CLOUD</p><h1>Building with <em>AI Agents.</em></h1><p>A dedicated space for documenting AI agent ideas, architecture, experiments and implementation progress—especially where agents meet cloud infrastructure and automation.</p><a class="button text-button" href="../">← Back to portfolio</a></div></section>
+<section class="wrap ai-content">
+<p class="eyebrow orange">PROJECTS & EXPLORATION</p>
+<article class="ai-project">
+<span class="status">IN PROGRESS</span>
+<h2>DubaiTech Job Agent</h2>
+<p>An agent-assisted job discovery workflow exploring how an AI agent can find relevant opportunities in Dubai, compare job descriptions with a resume, and prepare tailored application materials for review.</p>
+<p><strong>Planned technical direction</strong></p>
+<ul>
+<li>Use Google Cloud as the hosting platform, with Cloud Run for the core application.</li>
+<li>Use Terraform and GitHub Actions to manage infrastructure and deployment workflows.</li>
+<li>Explore browser automation for navigating job sites, with human review for applications and any interactive verification steps.</li>
+<li>Use an on-demand browser VM only where a full interactive browser session is needed.</li>
+</ul>
+<p><strong>Current presentation:</strong> This is a project in progress and an exploration area, not a claim of a completed production service or automated applications submitted.</p>
+<div class="ai-tags"><span>AI Agents</span><span>Google Cloud</span><span>Cloud Run</span><span>Terraform</span><span>GitHub Actions</span><span>Browser Automation</span></div>
+</article>
+<p class="desc">More agent experiments and technical write-ups can be added here as they take shape.</p>
+</section>
+</main>
+<footer><div class="wrap"><span>© <span id="year"></span> Raghu Pothula</span><a href="../">Portfolio home ↑</a></div></footer>
+<script src="../script.js"></script>
+</body></html>
