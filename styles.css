@@ -37,3 +37,41 @@ section[id]{scroll-margin-top:92px}
  .experience-period small{grid-column:2}
  .experience-title{flex-wrap:wrap}
 }
+
+
+/* Global typography increase — preserve the existing visual style */
+body{font-size:16px;line-height:1.8}
+.nav-links a{font-size:14px}
+.eyebrow,.label{font-size:11px}
+.lead{font-size:18px}
+.meta{font-size:12px}
+.trust b{font-size:13px}
+.two-col p{font-size:15px}
+.two-col .large{font-size:25px}
+.desc{font-size:15px}
+.role ul,.experience-detail ul{font-size:14px}
+.experience-period{font-size:11px}
+.experience-period small{font-size:10px}
+.experience-title h3{font-size:21px}
+.experience-title .company,.company{font-size:13px}
+.experience-tags span{font-size:10px}
+.cards h3{font-size:17px}
+.cards p{font-size:14px}
+.cards small{font-size:10px}
+.projects article a,.blog-cards b,.all{font-size:12px}
+.blog-cards h3{font-size:18px}
+.cert strong{font-size:14px}
+.cert small{font-size:12px}
+.credentials h3{font-size:19px}
+.contact-inner p:not(.eyebrow){font-size:15px}
+.contact-links a{font-size:14px}
+.contact-links span{font-size:13px}
+footer{font-size:11px}
+@media(max-width:950px){.nav-links a{font-size:13px}}
+@media(max-width:650px){
+ body{font-size:16px}
+ .lead{font-size:17px}
+ .two-col .large{font-size:23px}
+ .cards p,.desc,.two-col p{font-size:14px}
+ .blog-cards h3{font-size:17px}
+}
