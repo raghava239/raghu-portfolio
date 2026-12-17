@@ -69,3 +69,9 @@
 .cert-icon.google-cert-badge{width:38px;height:38px;flex:0 0 38px;padding:2px;background:transparent;border-radius:50%;overflow:hidden}
 .cert-icon.google-cert-badge img{width:100%;height:100%;object-fit:contain}
 @media(max-width:700px){.cert-icon.google-cert-badge{width:34px;height:34px;flex-basis:34px}}
+
+
+/* Final compact sizing: Google Cloud badge artwork should match a small issuer mark */
+.cert-card .cert-icon.google-cert-badge{display:flex;width:24px!important;height:24px!important;min-width:24px;max-width:24px;flex:0 0 24px!important;padding:0!important;margin:0 2px 0 5px!important;background:transparent!important;border:0;border-radius:0;overflow:visible}
+.cert-card .cert-icon.google-cert-badge img{display:block;width:24px!important;height:24px!important;max-width:24px!important;max-height:24px!important;object-fit:contain}
+@media(max-width:700px){.cert-card .cert-icon.google-cert-badge{width:22px!important;height:22px!important;min-width:22px;max-width:22px;flex-basis:22px!important}.cert-card .cert-icon.google-cert-badge img{width:22px!important;height:22px!important;max-width:22px!important;max-height:22px!important}}
