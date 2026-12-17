@@ -274,3 +274,77 @@ body { font-weight: 450; }
 @media(prefers-reduced-motion:reduce) {
   .portrait-frame { transition: none; }
 }
+
+
+/* Orange + blue + white palette */
+:root {
+  --paper: #ffffff;
+  --soft: #f2f6fb;
+  --ink: #172f4d;
+  --muted: #52677e;
+  --line: #dce5ef;
+  --navy: #12345a;
+  --orange: #f07832;
+  --orange2: #f07832;
+}
+body { background: #fff; color: #173451; }
+.site-header { background: rgba(255,255,255,.96); border-bottom-color: #e3eaf2; }
+.brand, .hero h1, .section-main h2, .credentials-layout h2 { color: #123b68; }
+.brand span, .eyebrow.orange, .section-kicker, .hero .eyebrow i,
+.eyebrow-divider, .skill-symbol { color: #ef762f; background-color: #ef762f; }
+.hero { background: #fff; color: #123b68; }
+.hero .eyebrow { color: #526b86; }
+.hero h1 em, .section-main h2 em, .credentials-layout h2 em,
+.contact-grid h2 em { color: #ef762f; }
+.lead, .body-copy p, .section-intro { color: #52677e; }
+.primary { background: #123b68; color: #fff; }
+.primary:hover { background: #205487; }
+.text-button, .nav-links a { color: #234d78; }
+.nav-links .nav-contact { border-bottom-color: #ef762f; color: #123b68; }
+.hero-proof { color: #52677e; }
+.hero-proof span:before { color: #ef762f; }
+.portrait-frame {
+  background: #eaf2fb;
+  border-color: #d6e4f3;
+  box-shadow: 14px 14px 0 #f07832, 0 22px 48px rgba(18,59,104,.13);
+}
+.portrait-frame:hover { box-shadow: 18px 19px 0 #f07832, 0 28px 55px rgba(18,59,104,.17); }
+.portrait-note { color: #45617e; }
+.signal-strip { background: #f3f7fc; border-color: #dce5ef; }
+.signal-grid b { color: #234d78; }
+.signal-grid small { color: #71859a; }
+.about-section, .expertise-section { background: #fff; }
+.about-statement { color: #234d78; }
+.experience-section, .credentials-section { background: #f1f6fc; }
+.experience-card { border-color: #d5e1ee; }
+.experience-card:last-child { border-bottom-color: #d5e1ee; }
+.current-tag { color: #c65d21; border-color: #f2b18b; background: #fff5ee; }
+.tag-row span { background: #e5eef8; color: #315779; }
+.expertise-grid { border-color: #dce5ef; }
+.expertise-card { border-color: #dce5ef; }
+.expertise-card h3, .project-card h3, .experience-title h3,
+.cert-card strong { color: #173f69; }
+.projects-section { background: #fff; }
+.project-card { border-color: #dce5ef; }
+.project-card>a, .education-card a { color: #e96d2d; }
+.project-card:hover { border-color: #ef762f; }
+.project-stage { color: #315779; }
+.credentials-section { border-color: #dce5ef; }
+.cert-card { border-color: #d3e0ed; }
+.cert-card:nth-last-child(-n+2) { border-bottom-color: #d3e0ed; }
+.cert-card small, .education-card p:not(.eyebrow) { color: #5c7187; }
+.education-card { background: #fff; border: 1px solid #dce5ef; }
+.contact-section { background: #123b68; color: #fff; }
+.contact-grid .eyebrow { color: #ffad78; }
+.contact-grid h2 { color: #fff; }
+.contact-links a { color: #ffb27f; }
+.contact-links span { color: #d4e2f1; }
+.light { background: #fff; color: #123b68; }
+.light:hover { background: #fff0e6; }
+footer { background: #0d2948; color: #d4e2f1; }
+footer a { color: #ffad78; }
+:focus-visible { outline-color: #ef762f; }
+@media(max-width:700px) {
+ .nav-links { background: #fff; border-bottom-color: #dce5ef; }
+ .experience-section, .projects-section, .credentials-section { background: #f1f6fc; }
+}
