@@ -57,3 +57,9 @@
 .cert-card strong{font-size:11px;line-height:1.4}
 .cert-card small{display:block;font-size:10px;line-height:1.35;margin-top:3px}
 @media(max-width:700px){.cert-grid{grid-template-columns:1fr;gap:9px}}
+
+
+/* Official Google Cloud certification badges from Credly */
+.cert-icon.google-cert-badge{width:54px;height:54px;flex:0 0 54px;padding:0;background:transparent;border-radius:50%;overflow:hidden}
+.cert-icon.google-cert-badge img{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:700px){.cert-icon.google-cert-badge{width:48px;height:48px;flex-basis:48px}}
