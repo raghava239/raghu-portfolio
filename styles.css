@@ -7,7 +7,7 @@
   --text: #202B3B;
   --muted: #607086;
   --line: #DCE5EF;
-  --font: "Google Sans", "Arial", sans-serif;
+  --font: "Google Sans Flex", "Google Sans", "Arial", sans-serif;
   --max: 1160px;
 }
 * { box-sizing: border-box; }
