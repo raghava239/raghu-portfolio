@@ -33,11 +33,6 @@ jobs:
         uses: actions/checkout@v4
       - name: Setup Pages
         uses: actions/configure-pages@v5
-      - name: Convert portrait to JPEG
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y imagemagick
-          magick assets/raghu-portrait.webp -strip -quality 92 assets/raghu-portrait.jpg
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
