@@ -241,3 +241,11 @@ img { max-width: 100%; }
 /* Compact homepage skills */
 .skill-cloud { display:flex; flex-wrap:wrap; gap:9px; margin-top:24px; }
 .skill-cloud span { padding:9px 13px; border:1px solid var(--line); border-radius:999px; color:var(--blue); background:var(--white); font-size:13px; font-weight:650; }
+
+/* About section profile image */
+.about-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,300px);align-items:center;gap:clamp(28px,5vw,64px)}
+.about-copy{min-width:0}
+.about-photo-wrap{position:relative;margin:0;padding:0 12px 12px 0;max-width:300px;justify-self:end}
+.about-photo-wrap:before{content:"";position:absolute;inset:12px 0 0 12px;border:1px solid #f2b98f;border-radius:6px}
+.about-photo{position:relative;display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 35%;border-radius:5px;box-shadow:0 16px 38px rgba(22,59,96,.12)}
+@media(max-width:720px){.about-layout{grid-template-columns:1fr;gap:26px}.about-photo-wrap{justify-self:start;width:min(78%,280px)}}
