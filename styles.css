@@ -249,3 +249,52 @@ img { max-width: 100%; }
 .about-photo-wrap:before{content:"";position:absolute;inset:12px 0 0 12px;border:1px solid #f2b98f;border-radius:6px}
 .about-photo{position:relative;display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 35%;border-radius:5px;box-shadow:0 16px 38px rgba(22,59,96,.12)}
 @media(max-width:720px){.about-layout{grid-template-columns:1fr;gap:26px}.about-photo-wrap{justify-self:start;width:min(78%,280px)}}
+
+
+/* Homepage: intro on the left, portrait and about content on the right */
+.hero-grid {
+  grid-template-columns: minmax(0, 1.05fr) minmax(300px, .75fr);
+  gap: clamp(42px, 7vw, 104px);
+  align-items: center;
+}
+.hero-about {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+  padding-block: 18px;
+}
+.hero-about .about-photo-wrap {
+  width: min(100%, 270px);
+  max-width: 270px;
+  justify-self: auto;
+  align-self: flex-start;
+}
+.hero-about .about-copy { max-width: 470px; }
+.hero-about .eyebrow { margin-bottom: 12px; }
+.hero-about h2 {
+  margin: 0 0 14px;
+  color: var(--blue);
+  font-size: clamp(29px, 3.2vw, 39px);
+  line-height: 1.12;
+  letter-spacing: -1.5px;
+}
+.hero-about h2 span { color: var(--orange); }
+.hero-about .about-lead {
+  max-width: 470px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.75;
+}
+@media (max-width: 720px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 34px;
+    padding-block: 48px 42px;
+  }
+  .hero-about { gap: 20px; padding: 0; }
+  .hero-about .about-photo-wrap { width: min(78%, 250px); }
+  .hero-about h2 { font-size: clamp(31px, 8vw, 39px); }
+}
