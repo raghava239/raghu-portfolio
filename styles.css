@@ -364,3 +364,20 @@ img { max-width: 100%; }
   .hero-about .about-photo-wrap { width: min(78%, 250px); }
   .hero-about h2 { font-size: clamp(31px, 8vw, 39px); }
 }
+
+
+/* Ensure the homepage portrait is visibly rendered */
+.hero-about .about-photo-wrap,
+.hero-about .about-photo {
+  display: block;
+  visibility: visible;
+  opacity: 1;
+}
+.hero-about .about-photo {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  min-height: 180px;
+  background: #edf2f7;
+}
