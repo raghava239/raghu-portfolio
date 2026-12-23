@@ -237,3 +237,7 @@ img { max-width: 100%; }
 @media(max-width:1000px){.hero-grid{grid-template-columns:minmax(0,1fr) minmax(270px,.8fr);gap:28px}.focus-card{padding:23px}}
 @media(max-width:720px){.hero-grid{grid-template-columns:1fr;gap:24px;padding-block:48px 38px}.hero-aside{padding:0 0 23px}.focus-card{padding:22px}.focus-orbit{width:94px;height:94px;margin:19px 0 16px}.orbit-core{width:46px;height:46px;font-size:15px}.node-one{left:41px}.focus-card h2{font-size:23px}.hero-aside-caption{right:0;font-size:8px}}
 @media(min-width:721px) and (max-width:1000px){.hero h1{font-size:clamp(56px,7vw,72px)}.hero-role{font-size:15px}.lead{font-size:17px}}
+
+/* Compact homepage skills */
+.skill-cloud { display:flex; flex-wrap:wrap; gap:9px; margin-top:24px; }
+.skill-cloud span { padding:9px 13px; border:1px solid var(--line); border-radius:999px; color:var(--blue); background:var(--white); font-size:13px; font-weight:650; }
